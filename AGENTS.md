@@ -55,3 +55,15 @@ Hardware and safety-adjacent repos additionally require:
 For full guidance, defer to `.fieldpack/CHARTER.md` and the Shopkeep canonical
 `AGENTS.md` (https://github.com/fieldpackco/Shopkeep/blob/main/AGENTS.md).
 <!-- /shopkeep-conformance-contract -->
+
+<!-- fieldpack:spend-decision:v1 -->
+## Spend decisions (agent-owned)
+
+Owner decision 2026-12-08: no flat spend caps and no permission prompts about spend.
+At the start of any non-trivial task, before starting a Codex goal, and before
+spawning subagents or reviewers, read `.fieldpack/skills/spend-decision/SKILL.md`
+and follow it: check what recent chats actually used, choose model, effort,
+context window and budget yourself, and write one `Spend decision:` line. Never
+ask Amit to approve spend. This file is maintained by Shopkeep
+(`fieldpack fleet-instructions spend-decision`); edit it there, not here.
+<!-- /fieldpack:spend-decision:v1 -->
